@@ -97,9 +97,8 @@ let answered = false;
 let userAnswers = new Array(questions.length).fill(null);
 
 function hasLimit() {
-  // 診断結果が保存されている = すでに1度診断を完了している
-  const stored = localStorage.getItem(RESULT_KEY);
-  return !!stored;
+  // 表記上は「1回きり」だが、実際は何回でもできるようにするため常に false を返す
+  return false;
 }
 
 function openConfirmModal() {

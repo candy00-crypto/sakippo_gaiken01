@@ -347,10 +347,7 @@ if (prevQuestionBtn) {
   });
 }
 
-// ページを開いたときに、過去の診断結果があれば最初の結果画面をそのまま表示
-const saved = loadSavedResult();
-if (saved && typeof saved.percent === "number") {
-  renderResult(saved.percent);
-}
+// 以前は「1回きり」のために、保存された結果があれば自動で結果画面を表示していたが、
+// 何回でも診断できるようにするため、自動表示は行わない。
 
 
